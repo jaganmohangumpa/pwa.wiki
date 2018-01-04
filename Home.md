@@ -6,12 +6,12 @@ git clone https://github.com/username/username.github.io
 
 cd username.github.io
 
-~$echo "Hello World" > index.html
+echo "Hello World" > index.html
 
 git add --all
 
-~$git commit -m "Initial commit"
+git commit -m "Initial commit"
 
-~$git push -u origin master
+git push -u origin master
 
 https://username.github.io
