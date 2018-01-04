@@ -1,17 +1,23 @@
-Create a repository
+1. Create a repository
 
-Head over to GitHub and create a new repository named username.github.io, where username is your username (or organization name) on GitHub.
+   Head over to GitHub and create a new repository named username.github.io, where username is your username (or organization name) on GitHub.
 
-git clone https://github.com/username/username.github.io  
+2. Clone the repository
+   Go to the folder where you want to store your project, and clone the new repository:
 
-cd username.github.io
+   git clone https://github.com/username/username.github.io
 
-echo "Hello World" > index.html
+3. Hello World
+   Enter the project folder and add an index.html file:   
 
-git add --all
+   cd username.github.io
+   echo "Hello World" > index.html
 
-git commit -m "Initial commit"
+4. Push it
+   Add, commit, and push your changes:
 
-git push -u origin master
+   git add --all
+   git commit -m "Initial commit"
+   git push -u origin master
 
 https://username.github.io
