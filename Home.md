@@ -11,13 +11,16 @@
    Enter the project folder and add an index.html file:   
 
    cd username.github.io
+
    echo "Hello World" > index.html
 
 4. Push it
    Add, commit, and push your changes:
 
    git add --all
+
    git commit -m "Initial commit"
+
    git push -u origin master
 
 https://username.github.io
